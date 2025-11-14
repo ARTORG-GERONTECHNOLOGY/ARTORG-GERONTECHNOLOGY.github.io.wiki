@@ -1,3 +1,4 @@
-## IT
-* [List of Servers](list-of-servers)
-* [Chores](it-chores)
+# IT
+
+* List of Servers
+* Chores
